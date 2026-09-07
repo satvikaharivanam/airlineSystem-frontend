@@ -1,0 +1,70 @@
+.navbar {
+  background-color: #784367;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar a, .navbar button {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+input, select {
+  padding: 8px;
+  margin: 5px 5px 5px 0;
+}
+
+button {
+  padding: 8px 14px;
+  background-color: #b983a8;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #b983a8;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: white;
+}
+
+table, th, td {
+  border: 1px solid #b983a8;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border: 1px solid #b983a8;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: green;
+}
