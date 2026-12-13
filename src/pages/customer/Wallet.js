@@ -106,10 +106,7 @@ function Wallet() {
         <div className="card-body">
           <h3>My Wallet</h3>
           <hr />
-          <h4>
-            Balance : {" "}
-            ₹{wallet ? wallet.money : 0}
-          </h4>
+          <h2 className="text-success">₹{wallet ? wallet.money : 0}</h2>
 
           <form className="mt-4" onSubmit={addMoney}>
             <input

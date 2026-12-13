@@ -16,6 +16,7 @@ import BookFlight from "./pages/customer/BookFlight";
 import MyBookings from "./pages/customer/MyBookings";
 import Wallet from "./pages/customer/Wallet";
 import MyWaitlist from "./pages/customer/MyWaitlist";
+import AdminAnalytics from "./pages/admin/AdminAnalytics";
 
 import "./App.css";
 
@@ -43,6 +44,7 @@ function App() {
         <Route path="/customer/bookings" element={<MyBookings />} />
         <Route path="/customer/wallet" element={<Wallet />} />
         <Route path="/customer/waitlist" element={<MyWaitlist />} />
+        <Route path="/admin/analytics" element={<AdminAnalytics />} />
       </Routes>
     </BrowserRouter>
   );

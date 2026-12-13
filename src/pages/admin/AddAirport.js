@@ -42,27 +42,25 @@ function AddAirport() {
       });
   };
 
-  return (
-    <div className="container">
-      <h2>Airports</h2>
+    return (
+    <div className="container mt-4 mb-5">
+      <h2 className="mb-4">🏢 Airports</h2>
 
-      <form onSubmit={handleSubmit}>
-        <input placeholder="Code" value={airportCode} onChange={(e) => setAirportCode(e.target.value)} required />
-        <input placeholder="Airport Name" value={airportName} onChange={(e) => setAirportName(e.target.value)} required />
-        <input placeholder="Airport Location" value={airportLocation} onChange={(e) => setAirportLocation(e.target.value)} required />
-        <input placeholder="Airport Address" value={airportAddress} onChange={(e) => setAirportAddress(e.target.value)} required />
-        <button type="submit">Add Airport</button>
-      </form>
+      <div className="card p-4 mb-4">
+        <form onSubmit={handleSubmit} className="admin-form">
+          <div className="row g-2">
+            <div className="col-md-3"><input className="form-control" placeholder="Code" value={airportCode} onChange={(e) => setAirportCode(e.target.value)} required /></div>
+            <div className="col-md-3"><input className="form-control" placeholder="Airport Name" value={airportName} onChange={(e) => setAirportName(e.target.value)} required /></div>
+            <div className="col-md-3"><input className="form-control" placeholder="Location" value={airportLocation} onChange={(e) => setAirportLocation(e.target.value)} required /></div>
+            <div className="col-md-3"><input className="form-control" placeholder="Address" value={airportAddress} onChange={(e) => setAirportAddress(e.target.value)} required /></div>
+          </div>
+          <button type="submit" className="btn btn-primary mt-2">Add Airport</button>
+        </form>
+      </div>
 
-      <table>
+      <table className="table">
         <thead>
-          <tr>
-            <th>Code</th>
-            <th>Name</th>
-            <th>Location</th>
-            <th>Address</th>
-            <th></th>
-          </tr>
+          <tr><th>Code</th><th>Name</th><th>Location</th><th>Address</th><th></th></tr>
         </thead>
         <tbody>
           {airports.map((a) => (

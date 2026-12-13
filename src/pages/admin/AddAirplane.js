@@ -49,31 +49,28 @@ function AddAirplane() {
       });
   };
 
-  return (
-    <div className="container">
-      <h2>Airplanes</h2>
+    return (
+    <div className="container mt-4 mb-5">
+      <h2 className="mb-4">🛩️ Airplanes</h2>
 
-      <form onSubmit={handleSubmit}>
-        <input placeholder="Airplane Code" value={airplaneCode} onChange={(e) => setAirplaneCode(e.target.value)} required />
-        <input placeholder="Airplane Name" value={airplaneName} onChange={(e) => setAirplaneName(e.target.value)} required />
-        <input placeholder="Airplane Description" value={airplaneDesc} onChange={(e) => setAirplaneDesc(e.target.value)} required />
-        <input type="number" placeholder="Total Seats" value={totalSeats} onChange={(e) => setTotalSeats(e.target.value)} required />
-        <input type="number" placeholder="Economy Seats" value={economy} onChange={(e) => setEconomy(e.target.value)} required />
-        <input type = "number" placeholder="Business Seats" value={business} onChange={(e) => setBusiness(e.target.value)} required />
-        <input type = "number" placeholder="First Class Seats" value={firstClass} onChange={(e) => setFirstClass(e.target.value)} required />
-        <button type="submit">Add Airplane</button>
-      </form>
+      <div className="card p-4 mb-4">
+        <form onSubmit={handleSubmit} className="admin-form">
+          <div className="row g-2">
+            <div className="col-md-4"><input className="form-control" placeholder="Airplane Code" value={airplaneCode} onChange={(e) => setAirplaneCode(e.target.value)} required /></div>
+            <div className="col-md-4"><input className="form-control" placeholder="Airplane Name" value={airplaneName} onChange={(e) => setAirplaneName(e.target.value)} required /></div>
+            <div className="col-md-4"><input className="form-control" placeholder="Description" value={airplaneDesc} onChange={(e) => setAirplaneDesc(e.target.value)} required /></div>
+            <div className="col-md-3"><input className="form-control" type="number" placeholder="Total Seats" value={totalSeats} onChange={(e) => setTotalSeats(e.target.value)} required /></div>
+            <div className="col-md-3"><input className="form-control" type="number" placeholder="Economy" value={economy} onChange={(e) => setEconomy(e.target.value)} required /></div>
+            <div className="col-md-3"><input className="form-control" type="number" placeholder="Business" value={business} onChange={(e) => setBusiness(e.target.value)} required /></div>
+            <div className="col-md-3"><input className="form-control" type="number" placeholder="First Class" value={firstClass} onChange={(e) => setFirstClass(e.target.value)} required /></div>
+          </div>
+          <button type="submit" className="btn btn-primary mt-2">Add Airplane</button>
+        </form>
+      </div>
 
-      <table>
+      <table className="table">
         <thead>
-          <tr>
-            <th>Code</th>
-            <th>Name</th>
-            <th>Economy</th>
-            <th>Business</th>
-            <th>First Class</th>
-            <th></th>
-          </tr>
+          <tr><th>Code</th><th>Name</th><th>Economy</th><th>Business</th><th>First</th><th></th></tr>
         </thead>
         <tbody>
           {airplanes.map((p) => (
